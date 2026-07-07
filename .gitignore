@@ -1,0 +1,31 @@
+# Local environment
+.env
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Keep environment tfvars in repo for assessment; ignore ad-hoc overrides
+terraform.tfvars.local
+
+# Database backups (keep directory, ignore dumps)
+backups/*.sql
+backups/*.sql.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
